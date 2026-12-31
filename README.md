@@ -28,3 +28,6 @@ Then visit `http://localhost:5500`.
 
 ## Important content note
 The initial content is populated from the resume supplied for this portfolio. Please verify dates, credentials, links and project details before publishing. In particular, check future-dated entries and replace all placeholder links and images.
+
+
+lalalalalallllalallalalallaksjfhkashfkashfashfkhasfihafklhafhafkjlhaklfhasklfhaklfhaklfhklahfklahfkjl
