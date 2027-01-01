@@ -6,7 +6,7 @@ export const certificates = [
         issuer: 'NPTEL',
         year: '2025',
         type: 'COURSE CERTIFICATE',
-        image: 'assets/images/certificates/C++.png',
+        image: 'assets/images/certificates/c++.png',
         link: '#'
     },
     {
